@@ -80,7 +80,7 @@
 |EXEC_RIG=VEDA/. [^5]|みとせのりこ|アルトネリコ 世界の終わりで詩い続ける少女～|[クルトヒュムネス ～神と対話した詩～　Ar tonelico hymmnos concert Complete BOX](https://shop.salburg.com/pc/product/9374/)|
 
 
-※1  絶版のようなのでストリーミングURL
+※1  絶版のようなのでストリーミングURL  
 ※2　「Sayonara」で始まる曲が複数あるため、またゲーム特典のサントラ収録曲のため入手困難。  
 ※3　ゲーム特典サントラのため入手困難  
 ※4　発売日は2019/1/30  
