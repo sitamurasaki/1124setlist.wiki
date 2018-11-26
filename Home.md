@@ -1,1 +1,1 @@
-Welcome to the 1124setlist wiki!
+https://github.com/sitamurasaki/1124setlist/wiki/ガストライブセットリスト＆購入URLリスト
